@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Responsive Form</title>
+    <link rel="stylesheet" href="style.css">
     <script type="text/javascript" src="loadloc.js" defer></script>
 </head>
 <body>
@@ -12,7 +13,107 @@
 <article>
 <div>
   <form id="myform" action="">
-    <!-- TODO TODO TODO -->
+    <fieldset>
+      <legend>Personal Information</legend>
+
+      <div>
+        <label for="title">Title</label>
+        <select id="title" name="title">
+          <option value="">-- Select --</option>
+          <option value="">-- Select --</option>
+          <option value="mr">Mr</option>
+          <option value="ms">Ms</option>
+          <option value="mrs">Mrs</option>
+          <option value="dr">Dr</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="firstName">First Name *</label>
+        <input id="firstName" name="firstName" type="text" required>
+      </div>
+
+      <div>
+        <label for="lastName">Last Name *</label>
+        <input id="lastName" name="lastName" type="text" required>
+      </div>
+
+      <div>
+        <label for="email">Email *</label>
+        <input id="email" name="email" type="email" required>
+      </div>
+    </fieldset>
+
+
+    <fieldset>
+    <legend>Address</legend>
+
+    <div>
+      <label for="street">Street *</label>
+      <input id="street" name="street" type="text" required>
+    </div>
+
+    <div>
+      <label for="city">City *</label>
+      <input id="city" name="city" type="text" required>
+    </div>
+
+    <div>
+      <label for="postalCode">Postal Code (NNNN-NNN) *</label>
+      <input id="postalCode" name="postalCode" type="text"
+             placeholder="1234-567" pattern="^\d{4}-\d{3}$" required>
+    </div>
+
+    <div>
+      <label for="loc">Country *</label>
+      <select id="loc" name="country" required>
+        <option value="">-- Select a country --</option>
+      </select>
+    </div>
+  </fieldset>
+
+
+  <fieldset>
+    <legend>Payment Details</legend>
+
+    <div>
+      <span>Credit Card Type *</span><br>
+
+      <input id="cardVisa" name="cardType" type="radio" value="visa" required>
+      <label for="cardVisa">Visa</label>
+
+      <input id="cardMaster" name="cardType" type="radio" value="mastercard" required>
+      <label for="cardMaster">Mastercard</label>
+
+      <input id="cardSas" name="cardType" type="radio" value="sas" required>
+      <label for="cardSas">SAS</label>
+    </div>
+
+    <div>
+      <label for="cardNumber">Card Number *</label>
+      <input id="cardNumber" name="cardNumber" type="text"
+             placeholder="13-19 digits" pattern="^\d{13,19}$" required>
+    </div>
+
+    <div>
+      <label for="expiry">Expiry Date *</label>
+      <input id="expiry" name="expiry" type="month" required>
+    </div>
+  </fieldset>
+
+
+  <fieldset>
+    <legend>Terms and Conditions</legend>
+
+    <div>
+      <input id="terms" name="terms" type="checkbox" required>
+      <label for="terms">I accept the terms and conditions *</label>
+    </div>
+  </fieldset>
+
+  <div>
+    <button type="submit">Submit</button>
+  </div>
 
     <!-- List of Countries -->
     <select id="loc" name="country1">
